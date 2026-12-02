@@ -65,6 +65,7 @@ Helps prevent counterfeit luxury goods.
 Teaches real-world supply chain use cases.
 
 # RESULT : 
-![Uploading land registation blockchain.png…]()
+<img width="1895" height="957" alt="land registation blockchain" src="https://github.com/user-attachments/assets/0a066473-dc2f-4567-a3f8-bff6c05b83eb" />
+
 
 
